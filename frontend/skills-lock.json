@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "stitch-sdk-readme": {
+      "source": "google-labs-code/stitch-sdk",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/stitch-sdk-readme/SKILL.md",
+      "computedHash": "300328cbafc720ea1b0f70d46c38fcd7fcb143af4dc0e617bae86a6eff9b1142"
+    }
+  }
+}

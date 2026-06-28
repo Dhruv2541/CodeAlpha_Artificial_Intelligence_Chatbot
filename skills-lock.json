@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "create-spring-boot-java-project": {
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "skillPath": "skills/create-spring-boot-java-project/SKILL.md",
+      "computedHash": "f295d4ddc256642e850e7d7a40526ed10aad2801e0c202e0b4c78506c52f4461"
+    },
+    "design-md": {
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/stitch-utilities/skills/design-md/SKILL.md",
+      "computedHash": "44af3e6e89a42a765d9cebf943f1e2ff3cdf43d1958341eb43fb7b74116f6691"
+    },
+    "gitignore-generator": {
+      "source": "jeremylongshore/claude-code-plugins-plus-skills",
+      "sourceType": "github",
+      "skillPath": "skills/01-devops-basics/gitignore-generator/SKILL.md",
+      "computedHash": "4dc2608488c42c8ba022b63ee46daf1d21cd4614f1e9443b863e1b8a4d255e02"
+    },
+    "stitch-sdk-readme": {
+      "source": "google-labs-code/stitch-sdk",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/stitch-sdk-readme/SKILL.md",
+      "computedHash": "300328cbafc720ea1b0f70d46c38fcd7fcb143af4dc0e617bae86a6eff9b1142"
+    }
+  }
+}
